@@ -1,0 +1,11 @@
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Meu novo website</title>
+</head>
+<body>
+	<div>
+		<h1>"Sejam bem vindos ao site do Dragon Ball Vs Naruto"!</h1>
+	</div>
+</body>
+</html>
